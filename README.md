@@ -28,3 +28,6 @@
 
 ## Run application from terminal
 - mvn clean compile exec:java
+
+## Architecture Decision Records
+- See `docs/adr/README.md` for architecture decisions and guardrails used by this project.
